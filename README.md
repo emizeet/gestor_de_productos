@@ -1,0 +1,1 @@
+APP que permite mediante el uso de varias funciones crear un catalogo de stock de productos y asignarle sus respectivos valores como por ejemplo: Nombre, Valor y Cantidad en stock. Incluí un menu dinamico para que la carga de items sea simple y amigable con el usuario que la utilice. Para ejecutarlo: python gestor.py
